@@ -1,4 +1,4 @@
-const Home = ({ setActivePage }) => {
+const Home = () => {
   return (
     <div
       style={{
@@ -52,32 +52,7 @@ const Home = ({ setActivePage }) => {
           Your dream wedding, crafted with love and elegance. Every detail
           perfected, every moment treasured.
         </p>
-        <button
-          onClick={() => setActivePage("Booking")}
-          style={{
-            marginTop: 36,
-            padding: "14px 48px",
-            background: "#3d2010",
-            color: "#f0e0c0",
-            border: "none",
-            fontFamily: "'Playfair Display', serif",
-            fontSize: 16,
-            letterSpacing: "0.15em",
-            cursor: "pointer",
-            boxShadow: "0 4px 20px rgba(61,32,16,0.3)",
-            transition: "all 0.3s",
-          }}
-          onMouseEnter={(e) => {
-            e.currentTarget.style.background = "#5a3a20";
-            e.currentTarget.style.transform = "translateY(-2px)";
-          }}
-          onMouseLeave={(e) => {
-            e.currentTarget.style.background = "#3d2010";
-            e.currentTarget.style.transform = "none";
-          }}
-        >
-          BOOK NOW
-        </button>
+       
       </div>
     </div>
   );
